@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "features": "Funktionen",
+    "how": "So funktioniert's",
+    "reviews": "Bewertungen",
+    "pricing": "Preise",
+    "progress": "Fortschritt",
+    "addWord": "Wort hinzufügen",
+    "signIn": "Anmelden",
+    "startFree": "Kostenlos starten",
+    "getStarted": "Loslegen"
+  },
+  "hero": {
+    "badge": "Angetrieben von fortschrittlicher KI",
+    "title1": "Erschließe deine Welt,",
+    "title2": "Eine Sprache nach der anderen",
+    "subtitle": "Lerne smarter mit KI. Personalisierte Lektionen, echte Gespräche und schnellerer Fortschritt — alles in einer Plattform.",
+    "ctaPrimary": "Jetzt lernen",
+    "ctaSecondary": "So funktioniert es"
+  },
+  "sections": {
+    "featuresTitle": "Alles, was du brauchst, um jede Sprache zu meistern",
+    "featuresSubtitle": "Angetrieben von modernster KI-Technologie",
+    "howTitle": "Sprich fließend in 3 einfachen Schritten",
+    "howSubtitle": "Unser KI-geführter Weg macht das Lernen mühelos",
+    "demoTitle": "Sprich mit KI wie mit einem echten Tutor",
+    "demoSubtitle": "Natürliche Gespräche mit sofortigem Feedback",
+    "testimonialsTitle": "Von Lernenden weltweit geliebt",
+    "testimonialsSubtitle": "Schließe dich Tausenden an, die ihr Leben mit LinguaMind verändert haben",
+    "pricingTitle": "Starte kostenlos, werde Premium, wenn du bereit bist",
+    "pricingSubtitle": "Wähle den Plan, der zu deinen Zielen passt",
+    "finalCtaTitle": "Bereit, deine Zukunft zu verändern?",
+    "finalCtaButton": "Starte deine Reise heute"
+  },
+  "pricing": { "getStarted": "Jetzt starten" }
+}

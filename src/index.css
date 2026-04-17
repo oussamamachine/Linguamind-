@@ -1,0 +1,453 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   LINGUIFY - Revolutionary Design System
+   Unique Color Palette: Cyan-Teal-Coral-Emerald
+   ============================================ */
+
+:root {
+  /* Signature Colors - NOT standard blue/purple */
+  --color-primary-cyan: #06b6d4;
+  --color-primary-teal: #14b8a6;
+  --color-accent-coral: #f06450;
+  --color-accent-emerald: #10b981;
+  --color-glow-cyan: rgba(6, 182, 212, 0.4);
+  --color-glow-teal: rgba(20, 184, 166, 0.4);
+  
+  /* 3D Perspective */
+  --perspective-distance: 1000px;
+  --transform-speed: 0.3s;
+  
+  /* Old variables for compatibility */
+  --bg: #0f172a;
+  --card: #1e293b;
+  --muted: #94a3b8;
+  --primary: #06b6d4;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body,#root {
+  height: 100%;
+  background: var(--bg);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #e2e8f0;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* ============================================
+   OLD STYLES - Kept for compatibility
+   ============================================ */
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+  padding: 20px;
+}
+
+.form-textarea {
+  width:100%;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius:8px;
+  padding:12px;
+  min-height:72px;
+  background: rgba(255,255,255,0.05);
+  color: white;
+}
+
+.muted { color: var(--muted); }
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-primary-cyan), var(--color-primary-teal));
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px var(--color-glow-cyan);
+}
+
+.empty-state {
+  padding: 36px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.filter-control {
+  background: var(--card);
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* ============================================
+   3D TRANSFORMS & PERSPECTIVE
+   ============================================ */
+
+.perspective-1000 {
+  perspective: 1000px;
+  transform-style: preserve-3d;
+}
+
+.perspective-2000 {
+  perspective: 2000px;
+  transform-style: preserve-3d;
+}
+
+.transform-gpu {
+  transform: translateZ(0);
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* ============================================
+   LIQUID MORPHING ANIMATIONS
+   ============================================ */
+
+@keyframes liquidMorph {
+  0%, 100% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    transform: rotate(0deg) scale(1);
+  }
+  25% {
+    border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+    transform: rotate(90deg) scale(1.1);
+  }
+  50% {
+    border-radius: 50% 50% 30% 70% / 30% 70% 70% 30%;
+    transform: rotate(180deg) scale(1);
+  }
+  75% {
+    border-radius: 70% 30% 50% 50% / 60% 40% 60% 40%;
+    transform: rotate(270deg) scale(1.1);
+  }
+}
+
+@keyframes liquidFloat {
+  0%, 100% {
+    transform: translateY(0) translateX(0);
+  }
+  33% {
+    transform: translateY(-30px) translateX(20px);
+  }
+  66% {
+    transform: translateY(-15px) translateX(-15px);
+  }
+}
+
+@keyframes particleFloat {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateY(-40px) scale(1.5);
+    opacity: 0.6;
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 20px var(--color-glow-cyan),
+                0 0 40px var(--color-glow-cyan),
+                0 0 60px var(--color-glow-teal);
+  }
+  50% {
+    box-shadow: 0 0 30px var(--color-glow-cyan),
+                0 0 60px var(--color-glow-cyan),
+                0 0 90px var(--color-glow-teal);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+@keyframes rotate3D {
+  0% {
+    transform: rotateY(0deg) rotateX(0deg);
+  }
+  50% {
+    transform: rotateY(180deg) rotateX(10deg);
+  }
+  100% {
+    transform: rotateY(360deg) rotateX(0deg);
+  }
+}
+
+/* OLD blob animation - kept for compatibility */
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* ============================================
+   GLASSMORPHISM 2.0 - Enhanced
+   ============================================ */
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  transition: all var(--transform-speed) ease;
+}
+
+.glass-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 12px 48px 0 rgba(0, 0, 0, 0.5);
+  transform: translateY(-5px);
+}
+
+.glass-intense {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(40px) saturate(200%);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+/* ============================================
+   GRADIENT UTILITIES - Unique Palette
+   ============================================ */
+
+.gradient-text {
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-cyan-teal {
+  background: linear-gradient(135deg, var(--color-primary-cyan), var(--color-primary-teal));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-coral {
+  background: linear-gradient(135deg, #f06450, #ff8a75);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ============================================
+   HOVER EFFECTS - Unique
+   ============================================ */
+
+.hover-glow {
+  transition: box-shadow 0.3s ease;
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 20px var(--color-glow-cyan);
+}
+
+.hover-lift {
+  transition: all var(--transform-speed) cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.hover-lift:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.hover-glow-cyan {
+  transition: all var(--transform-speed) ease;
+}
+
+.hover-glow-cyan:hover {
+  box-shadow: 0 0 30px var(--color-glow-cyan),
+              0 0 60px var(--color-glow-cyan),
+              0 0 90px var(--color-glow-teal);
+  transform: scale(1.05);
+}
+
+.hover-3d-rotate {
+  transition: transform var(--transform-speed) ease;
+  transform-style: preserve-3d;
+}
+
+.hover-3d-rotate:hover {
+  transform: rotateY(10deg) rotateX(5px) scale(1.05);
+}
+
+/* ============================================
+   CUSTOM SCROLLBAR - Gradient
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color-primary-cyan), var(--color-primary-teal));
+  border-radius: 10px;
+  border: 2px solid #1e293b;
+  transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--color-primary-teal), var(--color-accent-emerald));
+  box-shadow: 0 0 10px var(--color-glow-cyan);
+}
+
+/* ============================================
+   TEXT EFFECTS - Premium
+   ============================================ */
+
+.text-glow-cyan {
+  text-shadow: 0 0 20px var(--color-glow-cyan),
+               0 0 40px var(--color-glow-cyan),
+               0 0 60px var(--color-glow-teal);
+}
+
+.text-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--color-primary-cyan) 0%,
+    var(--color-primary-teal) 50%,
+    var(--color-primary-cyan) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 3s linear infinite;
+}
+
+/* ============================================
+   ANIMATIONS - Advanced
+   ============================================ */
+
+.animate-liquid {
+  animation: liquidMorph 8s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: liquidFloat 6s ease-in-out infinite;
+}
+
+.animate-particle {
+  animation: particleFloat 4s ease-in-out infinite;
+}
+
+.animate-rotate-3d {
+  animation: rotate3D 20s linear infinite;
+}
+
+/* ============================================
+   SELECTION & FOCUS STATES
+   ============================================ */
+
+::selection {
+  background: var(--color-primary-cyan);
+  color: white;
+}
+
+::-moz-selection {
+  background: var(--color-primary-cyan);
+  color: white;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary-cyan);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+.shadow-glow-cyan {
+  box-shadow: 0 0 30px var(--color-glow-cyan),
+              0 10px 50px rgba(0, 0, 0, 0.3);
+}
+
+.shadow-glow-teal {
+  box-shadow: 0 0 30px var(--color-glow-teal),
+              0 10px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* ============================================
+   RESPONSIVE UTILITIES
+   ============================================ */
+
+@media (max-width: 768px) {
+  :root {
+    --perspective-distance: 500px;
+  }
+}

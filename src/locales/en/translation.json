@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "how": "How It Works",
+    "reviews": "Reviews",
+    "pricing": "Pricing",
+    "progress": "Progress",
+    "addWord": "Add Word",
+    "signIn": "Sign In",
+    "startFree": "Start Free",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "badge": "Powered by Advanced AI",
+    "title1": "Unlock Your World,",
+    "title2": "One Language at a Time",
+    "subtitle": "Learn smarter with AI. Personalized lessons, real conversations, and faster progress — all in one beautiful platform.",
+    "ctaPrimary": "Start Learning",
+    "ctaSecondary": "See How It Works"
+  },
+  "sections": {
+    "featuresTitle": "Everything You Need to Master Any Language",
+    "featuresSubtitle": "Powered by cutting-edge AI technology",
+    "howTitle": "Start Speaking Fluently in 3 Simple Steps",
+    "howSubtitle": "Our AI-guided path makes language learning effortless",
+    "demoTitle": "Talk to AI Like a Real Tutor",
+    "demoSubtitle": "Natural conversations with instant feedback",
+    "testimonialsTitle": "Loved by Learners Worldwide",
+    "testimonialsSubtitle": "Join thousands who transformed their lives with LinguaMind",
+    "pricingTitle": "Start Free, Go Premium When You're Ready",
+    "pricingSubtitle": "Choose the plan that fits your learning goals",
+    "finalCtaTitle": "Ready to Transform Your Future?",
+    "finalCtaButton": "Start Your Journey Today"
+  },
+  "pricing": { "getStarted": "Get Started" }
+}

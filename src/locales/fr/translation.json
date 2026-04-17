@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "features": "Fonctionnalités",
+    "how": "Comment ça marche",
+    "reviews": "Avis",
+    "pricing": "Tarifs",
+    "progress": "Progrès",
+    "addWord": "Ajouter un mot",
+    "signIn": "Se connecter",
+    "startFree": "Commencer gratuitement",
+    "getStarted": "Commencer"
+  },
+  "hero": {
+    "badge": "Propulsé par une IA avancée",
+    "title1": "Débloquez votre monde,",
+    "title2": "Une langue à la fois",
+    "subtitle": "Apprenez plus intelligemment avec l'IA. Leçons personnalisées, vraies conversations et progression plus rapide — tout en une seule plateforme.",
+    "ctaPrimary": "Commencer à apprendre",
+    "ctaSecondary": "Découvrir le fonctionnement"
+  },
+  "sections": {
+    "featuresTitle": "Tout pour maîtriser n'importe quelle langue",
+    "featuresSubtitle": "Propulsé par une technologie IA de pointe",
+    "howTitle": "Parlez couramment en 3 étapes simples",
+    "howSubtitle": "Notre parcours guidé par l'IA rend l'apprentissage facile",
+    "demoTitle": "Parlez à l'IA comme à un vrai tuteur",
+    "demoSubtitle": "Conversations naturelles avec retour instantané",
+    "testimonialsTitle": "Adoré par des apprenants du monde entier",
+    "testimonialsSubtitle": "Rejoignez des milliers de personnes transformées par LinguaMind",
+    "pricingTitle": "Commencez gratuitement, passez au Premium quand vous êtes prêt",
+    "pricingSubtitle": "Choisissez l'offre qui convient à vos objectifs",
+    "finalCtaTitle": "Prêt à transformer votre avenir ?",
+    "finalCtaButton": "Commencer votre aventure"
+  },
+  "pricing": { "getStarted": "Commencer" }
+}
